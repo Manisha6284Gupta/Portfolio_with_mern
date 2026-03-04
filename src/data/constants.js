@@ -97,6 +97,10 @@ export const skills = [
       image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg",
     },
     {
+  name: "Vercel",
+  image: "https://assets.vercel.com/image/upload/front/favicon/vercel/180x180.png",
+},
+    {
       name: "Figma",
       image: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
     },
@@ -229,7 +233,7 @@ export const projects = [
     image: "ResumeBuilding.png",
     tags: ["React.js", "PostgreSQL", "Node.js", "Express.js", "Redux", "React Flow"],
     category: "Web App",
-    github: "https://github.com/username/resume-building",
+    github: "https://github.com/Manisha6284Gupta/Resume_Building",
     webapp: "https://resume-new-khv8.vercel.app/"
   },
   {
@@ -253,8 +257,8 @@ export const projects = [
     image: "portfoilo.png",
     tags: ["React.js", "MongoDB", "Node.js", "Express.js", "Redux"],
     category: "Web App",
-    github: "https://github.com/rishavchanda/Podstream",
-    webapp: "https://podstream.netlify.app/"
+    github: "https://github.com/Manisha6284Gupta/Portfolio_with_mern",
+    webapp: "https://portfolio-with-mern-one.vercel.app/"
   },
   {
     id: 1,
@@ -265,7 +269,7 @@ export const projects = [
     image: "edu.png",
     tags: ["React.js", "MongoDB", "Node.js", "Express.js", "Redux", "NodeMailer"],
     category: "Web App",
-    github: "https://github.com/username/eduplan",
+    github: "https://github.com/Manisha6284Gupta/EduPlan",
     webapp: "https://vexa-app.netlify.app/"
   },
   {
@@ -277,7 +281,7 @@ export const projects = [
     image: "Codify.png",
     tags: ["React.js", "MongoDB", "Node.js", "Express.js", "Redux", "NodeMailer"],
     category: "Web App",
-    github: "https://github.com/username/codify",
+    github: "https://github.com/Manisha6284Gupta/InterviewCallingPlatform",
     webapp: "https://vexa-app.netlify.app/"
   },
   {
@@ -313,7 +317,7 @@ export const projects = [
   image: "dc_dashboard.png",
   tags: ["React.js", "Node.js", "Express.js", "MongoDB", "REST API"],
   category: "web app",
-  github: "https://github.com/yourusername/dc-dashboard",
+  github: "https://github.com/Manisha6284Gupta/DC_Dashboard",
   webapp: "https://your-live-link.com"
 }
 ]
